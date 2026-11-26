@@ -36,7 +36,7 @@ function updated(days: number): string {
 </script>
 
 <template>
-  <HomeSectionFrame id="collections" title="Your collections">
+  <HomeSectionFrame id="collections" title="Your recent collections">
     <div class="reader-collections">
       <!-- `home-article-cards`: laid out like every other module's cards (two to a row on wide Vector). -->
       <div class="home-article-cards reader-collections__cards">
